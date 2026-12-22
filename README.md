@@ -59,25 +59,25 @@ its own profile before it is cropped.
 ## `images/issue-*`
 
 An open issue's rule on the library's own example app: what the library draws, and below it what CSS says. `main` at
-8511143, release build with React Native 0.86.3, Android 16 emulator. The moving ones play at 25 frames a second.
+8511143, release build with React Native 0.86.3: an Android 16 emulator and an iPhone 12 Pro Max, iOS 27.2.1. The moving ones play at 25 frames a second.
 
 | Issue | The rule | Screen |
 | --- | --- | --- |
-| [#512](https://github.com/nativewind/react-native-css/issues/512) | `@container (width > 10em)` | [seen](images/issue-512-container-em-bound.png) |
-| [#513](https://github.com/nativewind/react-native-css/issues/513) | `@container style(--theme: dark)` | [seen](images/issue-513-container-style-query.png) |
-| [#514](https://github.com/nativewind/react-native-css/issues/514) | `@media (prefers-contrast: more)`, high-contrast text on | [seen](images/issue-514-prefers-contrast.png) |
-| [#515](https://github.com/nativewind/react-native-css/issues/515) | `@media (min-device-width: 1px)` | [seen](images/issue-515-device-width.png) |
-| [#516](https://github.com/nativewind/react-native-css/issues/516) | `width: 50dvw` | [seen](images/issue-516-dynamic-viewport-width.png) |
-| [#518](https://github.com/nativewind/react-native-css/issues/518) | `margin: var(--space)` over `12px 48px` | [seen](images/issue-518-margin-through-variable.png) |
-| [#519](https://github.com/nativewind/react-native-css/issues/519) | `aspect-ratio: 0 / 0` | [seen](images/issue-519-aspect-ratio-zero.png) |
-| [#520](https://github.com/nativewind/react-native-css/issues/520) | `color: hsla(var(--primary))` over `0 84.2% 60.2% / 60%` | [seen](images/issue-520-hsla-percentage-alpha.png) |
-| [#521](https://github.com/nativewind/react-native-css/issues/521) | `.a, .b::wat { color: red }` | [seen](images/issue-521-unknown-pseudo-element.png) |
-| [#523](https://github.com/nativewind/react-native-css/issues/523) | `translate: var(--offset)` over `120px 1cap` | [seen](images/issue-523-partly-converted-variable.png) |
-| [#526](https://github.com/nativewind/react-native-css/issues/526) | `transition-timing-function: var(--steps)` over `steps(4)` | [seen](images/issue-526-steps-through-variable.gif) |
-| [#528](https://github.com/nativewind/react-native-css/issues/528) | `transition-property: var(--properties)` over `--brand, width` | [seen](images/issue-528-dashed-ident.gif) |
-| [#529](https://github.com/nativewind/react-native-css/issues/529) | `flex-direction: var(--direction)` over `Row` | [seen](images/issue-529-keyword-case.png) |
-| [#533](https://github.com/nativewind/react-native-css/issues/533) | `transition-property: var(--missing), height` | [seen](images/issue-533-unresolved-list-item.gif) |
-| [#551](https://github.com/nativewind/react-native-css/issues/551) | `animation-iteration-count: var(--count)` over `2px` | [seen](images/issue-551-custom-property-unit.gif) |
-| [#552](https://github.com/nativewind/react-native-css/issues/552) | `border: var(--border)` over `6px, solid`, `border-inline-width: var(--width)` over `red` | [seen](images/issue-552-invalid-through-variable.png) |
-| [#553](https://github.com/nativewind/react-native-css/issues/553) | `transform: matrix(…)`, `transform: translate3d(…)` | [seen](images/issue-553-matrix-and-3d.png) |
-| [#596](https://github.com/nativewind/react-native-css/issues/596) | `border: 10px solid light-dark(…)`, in the dark scheme | [seen](images/issue-596-light-dark-border.png) |
+| [#512](https://github.com/nativewind/react-native-css/issues/512) | `@container (width > 10em)` | [Android](images/issue-512-container-em-bound.png) · [iOS](images/issue-512-container-em-bound-ios.png) |
+| [#513](https://github.com/nativewind/react-native-css/issues/513) | `@container style(--theme: dark)` | [Android](images/issue-513-container-style-query.png) · [iOS](images/issue-513-container-style-query-ios.png) |
+| [#514](https://github.com/nativewind/react-native-css/issues/514) | `@media (prefers-contrast: more)`, high-contrast text on (Android), Increase Contrast on (iOS) | [Android](images/issue-514-prefers-contrast.png) · [iOS](images/issue-514-prefers-contrast-ios.png) |
+| [#515](https://github.com/nativewind/react-native-css/issues/515) | `@media (min-device-width: 1px)` | [Android](images/issue-515-device-width.png) · [iOS](images/issue-515-device-width-ios.png) |
+| [#516](https://github.com/nativewind/react-native-css/issues/516) | `width: 50dvw` | [Android](images/issue-516-dynamic-viewport-width.png) · [iOS](images/issue-516-dynamic-viewport-width-ios.png) |
+| [#518](https://github.com/nativewind/react-native-css/issues/518) | `margin: var(--space)` over `12px 48px` | [Android](images/issue-518-margin-through-variable.png) · [iOS](images/issue-518-margin-through-variable-ios.png) |
+| [#519](https://github.com/nativewind/react-native-css/issues/519) | `aspect-ratio: 0 / 0` | [Android](images/issue-519-aspect-ratio-zero.png) · [iOS](images/issue-519-aspect-ratio-zero-ios.png) |
+| [#520](https://github.com/nativewind/react-native-css/issues/520) | `color: hsla(var(--primary))` over `0 84.2% 60.2% / 60%` | [Android](images/issue-520-hsla-percentage-alpha.png) · [iOS](images/issue-520-hsla-percentage-alpha-ios.png) |
+| [#521](https://github.com/nativewind/react-native-css/issues/521) | `.a, .b::wat { color: red }` | [Android](images/issue-521-unknown-pseudo-element.png) · [iOS](images/issue-521-unknown-pseudo-element-ios.png) |
+| [#523](https://github.com/nativewind/react-native-css/issues/523) | `translate: var(--offset)` over `120px 1cap` | [Android](images/issue-523-partly-converted-variable.png) · [iOS](images/issue-523-partly-converted-variable-ios.png) |
+| [#526](https://github.com/nativewind/react-native-css/issues/526) | `transition-timing-function: var(--steps)` over `steps(4)` | [Android](images/issue-526-steps-through-variable.gif) · [iOS](images/issue-526-steps-through-variable-ios.gif) |
+| [#528](https://github.com/nativewind/react-native-css/issues/528) | `transition-property: var(--properties)` over `--brand, width` | [Android](images/issue-528-dashed-ident.gif) · [iOS](images/issue-528-dashed-ident-ios.gif) |
+| [#529](https://github.com/nativewind/react-native-css/issues/529) | `flex-direction: var(--direction)` over `Row` | [Android](images/issue-529-keyword-case.png) · [iOS](images/issue-529-keyword-case-ios.png) |
+| [#533](https://github.com/nativewind/react-native-css/issues/533) | `transition-property: var(--missing), height` | [Android](images/issue-533-unresolved-list-item.gif) · [iOS](images/issue-533-unresolved-list-item-ios.gif) |
+| [#551](https://github.com/nativewind/react-native-css/issues/551) | `animation-iteration-count: var(--count)` over `2px` | [Android](images/issue-551-custom-property-unit.gif) · [iOS](images/issue-551-custom-property-unit-ios.gif) |
+| [#552](https://github.com/nativewind/react-native-css/issues/552) | `border: var(--border)` over `6px, solid`, `border-inline-width: var(--width)` over `red` | [Android](images/issue-552-invalid-through-variable.png) · [iOS](images/issue-552-invalid-through-variable-ios.png) |
+| [#553](https://github.com/nativewind/react-native-css/issues/553) | `transform: matrix(…)`, `transform: translate3d(…)` | [Android](images/issue-553-matrix-and-3d.png) · [iOS](images/issue-553-matrix-and-3d-ios.png) |
+| [#596](https://github.com/nativewind/react-native-css/issues/596) | `border: 10px solid light-dark(…)`, in the dark scheme | [Android](images/issue-596-light-dark-border.png) · [iOS](images/issue-596-light-dark-border-ios.png) |
